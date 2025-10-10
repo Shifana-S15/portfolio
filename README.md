@@ -1,20 +1,48 @@
-<<<<<<< HEAD
-# React + Vite
+# 🌐 Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Live Demo](https://img.shields.io/badge/Live%20Website-Visit%20Now-pink)](https://shifana-s15.github.io/portfolio)
 
-Currently, two official plugins are available:
+A modern, responsive, and animated **portfolio website** built using **React + Vite**, designed to showcase my work, technical skills, and projects in **AI, Data Science, and Web Development**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ⚡ **Fully Responsive** – Seamlessly adapts to all devices  
+- 🎨 **Modern UI Design** – Gradient backgrounds and subtle glassmorphism effects  
+- 🧠 **Dynamic Skill Bars** – Animated with Framer Motion  
+- 💼 **Project Showcase** – Displays company, academic, and personal projects  
+- 💌 **Contact Form** – Integrated with EmailJS for instant message delivery  
+- 🌈 **Smooth Animations** – Scroll and hover animations across all sections  
+- ☁️ **Free Hosting** – Deployed on GitHub Pages  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# portfolio
->>>>>>> b5125e800b01d4aae94884698cde58c34c000dc7
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|-----------|--------------|
+| **Frontend Framework** | React (Vite) |
+| **Styling** | Tailwind CSS |
+| **Animations** | Framer Motion |
+| **Email Service** | EmailJS |
+| **Icons** | Lucide React, React Icons |
+| **Hosting** | GitHub Pages |
+
+---
+
+## 🧩 Sections Overview
+
+- 🏠 **About Me** – Professional introduction with animated text  
+- 💡 **Services** – What I offer (AI/ML, Data Science, Web Development, UI/UX, Django, etc.)  
+- ⚙️ **Skills** – Interactive skill progression bars  
+- 💼 **Projects** – Collection of my academic, company, and self-built applications  
+- 📬 **Contact** – Email form + links to LinkedIn and GitHub  
+
+---
+
+## ⚙️ Deployment
+
+This portfolio is deployed using **GitHub Pages**.
+
+
